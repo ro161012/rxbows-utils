@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "rxbowhud",
   "version": "${version}",
-  "name": "rxbows utils",
+  "name": "rxbow's utils",
   "description": "A clean util mod for pvp.",
   "authors": [
     "rxbow"

@@ -18,7 +18,7 @@ import main.walksy.lib.api.config.option.Options;
 import main.walksy.lib.api.config.value.WLColor;
 
 public final class RxbHudMenu implements WalksyLibApi {
-   public static final String NAME = "rxbows utils";
+   public static final String NAME = "rxbow's utils";
    private static final String HIDE_SPRINT = "Enable Show Sprint Indicator";
    private static final Supplier<Boolean> SPRINT_ON = () -> cfg().sprint.enabled;
    private static final Set<Option<?>> OWN_OPTIONS = Collections.newSetFromMap(new IdentityHashMap<>());

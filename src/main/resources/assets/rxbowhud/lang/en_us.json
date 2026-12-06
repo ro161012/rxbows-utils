@@ -1,0 +1,7 @@
+{
+  "key.rxbowhud.zoom": "Zoom",
+  "key.category.walksylib.rxbow_s_utils": "rxbow's utils",
+  "rxbowhud.status.toggled": "[Sprinting (Toggled)]",
+  "rxbowhud.status.key_held": "[Sprinting (Key Held)]",
+  "rxbowhud.status.idle": "[Not Sprinting]"
+}

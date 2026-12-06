@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.rxbow.hud.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "InGameHudMixin",
+    "AutoSprintFixClientPlayerMixin",
+    "AutoSprintFixStickyKeyBindingMixin",
+    "WalkyLibOptionRowMixin",
+    "ScreenMixin",
+    "GuiRenderStateAccessor",
+    "SplashOverlayMixin",
+    "MinecraftClientMixin",
+    "GameRendererMixin",
+    "MouseMixin",
+    "NoResourcePackWarningsOptionsMixin",
+    "NoResourcePackWarningsPackEntryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "rxbowhud",
+  "version": "${version}",
+  "name": "rxbow's utils",
+  "description": "A clean util mod for pvp.",
+  "authors": [
+    "rxbow"
+  ],
+  "license": "MIT",
+  "icon": "assets/rxbowhud/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.rxbow.hud.RxbHudClient"
+    ],
+    "walksylib": [
+      "dev.rxbow.hud.RxbHudMenu"
+    ]
+  },
+  "mixins": [
+    "rxbowhud.mixins.json",
+    "rxbhudelems.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "walksylib": ">=2.0.0"
+  },
+  "recommends": {
+    "modmenu": "*"
+  }
+}

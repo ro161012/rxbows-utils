@@ -9,4 +9,4 @@ pluginManagement {
     }
 }
 
-rootProject.name = 'rxbows-hud'
+rootProject.name = 'rxbows-utils'

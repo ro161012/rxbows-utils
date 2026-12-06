@@ -1,6 +1,6 @@
 # Third-party notices
 
-This project patches the shipped **rxbow's utils** JAR (`rxbowhud`, Minecraft 1.21.11, MIT, author
+This project patches the shipped **rxbows utils** JAR (`rxbowhud`, Minecraft 1.21.11, MIT, author
 rxbow). The upstream code and its licence are untouched; this file covers what the patch adds.
 
 - **WI Zoom** — https://github.com/Wurst-Imperium/WI-Zoom, by Wurst-Imperium and contributors,

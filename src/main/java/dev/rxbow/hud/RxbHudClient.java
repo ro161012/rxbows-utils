@@ -8,7 +8,7 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 public final class RxbHudClient implements ClientModInitializer {
-   public static final Logger LOGGER = LoggerFactory.getLogger("rxbow's utils");
+   public static final Logger LOGGER = LoggerFactory.getLogger("rxbows utils");
 
    public void onInitializeClient() {
       RxbHudZoom.init();
@@ -18,7 +18,7 @@ public final class RxbHudClient implements ClientModInitializer {
          } catch (IOException var1) {
             LOGGER.warn("Could not save rxbowhud.json during shutdown.", var1);
          }
-      }, "rxbow's utils config save"));
+      }, "rxbows utils config save"));
       ClientTickEvents.END_CLIENT_TICK.register((EndTick)client -> RxbHudMenu.tick());
    }
 }

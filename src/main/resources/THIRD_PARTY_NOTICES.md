@@ -31,10 +31,10 @@ rxbow). The upstream code and its licence are untouched; this file covers what t
   `dev.rxbow.hud.AutoSprintFix` respawn guard and the two AutoSprintFix mixins are a port of its
   **1.21.11** implementation: they keep the sprint toggle enabled through
   `ClientPlayerEntity.requestRespawn()` by suppressing the `StickyKeyBinding.untoggle()` reset during
-  that call (MC-263293). Exposed as **Keep Sprint Toggle On Respawn** in Sprint.
+  that call (MC-263293). Exposed as **Keep Sprint Toggle On Respawn** in Tweaks.
 - Because those parts are derived from GPL-3.0 code, **the files added by this patch — and any jar that
   combines them with the upstream mod — are subject to the GPL-3.0 when distributed.** This build is
   for personal use: do not redistribute it without honouring that licence, and keep this file and
   `licenses/` with the jar if you do.
-- WalksyLib (the config menu and Edit HUD this mod uses) and Mod Menu are separate mods and are not
-  bundled here. Minecraft and Fabric API are not bundled either.
+- WalksyLib (the config menu this mod uses) and Mod Menu are separate mods and are not bundled
+  here. Minecraft and Fabric API are not bundled either.

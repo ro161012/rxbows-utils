@@ -16,7 +16,7 @@ public final class RxbHudZoom {
    private static final double DEFAULT_LEVEL = 3.0;
    private static final double MIN_LEVEL = 1.0;
    private static final double MAX_LEVEL = 50.0;
-   private final WLKeyMapping zoomKey = WLKeyMapping.create("key.rxbowhud.zoom", GLFW.GLFW_KEY_UNKNOWN, "rxbow's utils");
+   private WLKeyMapping zoomKey;
    private double currentLevel = DEFAULT_LEVEL;
    private Double defaultMouseSensitivity;
 
@@ -24,15 +24,19 @@ public final class RxbHudZoom {
    }
 
    public static void init() {
-      // Calling this method initializes this class, which registers the zoom key mapping.
+      INSTANCE.zoomKey();
    }
 
    public WLKeyMapping zoomKey() {
+      if (this.zoomKey == null) {
+         this.zoomKey = WLKeyMapping.create("key.rxbowhud.zoom", GLFW.GLFW_KEY_UNKNOWN, "rxbow's utils");
+      }
+
       return this.zoomKey;
    }
 
    public boolean isZoomHeld() {
-      return this.zoomKey.isDown();
+      return this.zoomKey().isDown();
    }
 
    public float changeFovBasedOnZoom(float fov) {

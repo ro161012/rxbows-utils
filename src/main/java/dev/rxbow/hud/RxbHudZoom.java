@@ -24,6 +24,7 @@ public final class RxbHudZoom {
    }
 
    public static void init() {
+      // Calling this method initializes this class, which registers the zoom key mapping.
    }
 
    public WLKeyMapping zoomKey() {

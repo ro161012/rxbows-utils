@@ -11,7 +11,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 public abstract class AutoSprintFixStickyKeyBindingMixin {
    @Inject(method = "untoggle", at = @At("HEAD"), cancellable = true)
    private void rxbowhud$keepSprintToggle(CallbackInfo callback) {
-      if (AutoSprintFix.shouldKeepSprintToggle()) {
+      if (AutoSprintFix.shouldKeepSprintToggle((StickyKeyBinding)(Object)this)) {
          callback.cancel();
       }
    }

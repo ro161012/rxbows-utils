@@ -19,8 +19,7 @@
     ]
   },
   "mixins": [
-    "rxbowhud.mixins.json",
-    "rxbhudelems.mixins.json"
+    "rxbowhud.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.17.0",

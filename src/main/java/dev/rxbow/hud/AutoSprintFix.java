@@ -1,5 +1,8 @@
 package dev.rxbow.hud;
 
+import net.minecraft.client.MinecraftClient;
+import net.minecraft.client.option.StickyKeyBinding;
+
 /**
  * Keeps Minecraft's sprint toggle from being cleared during a respawn.
  *
@@ -22,7 +25,12 @@ public final class AutoSprintFix {
       respawning = false;
    }
 
-   public static boolean shouldKeepSprintToggle() {
-      return respawning && RxbHud.INSTANCE.config().keepSprintToggleOnRespawn;
+   public static boolean shouldKeepSprintToggle(StickyKeyBinding binding) {
+      MinecraftClient client = MinecraftClient.getInstance();
+      return respawning
+         && RxbHud.INSTANCE.config().keepSprintToggleOnRespawn
+         && client != null
+         && client.options != null
+         && binding == client.options.sprintKey;
    }
 }

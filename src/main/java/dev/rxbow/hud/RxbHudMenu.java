@@ -14,7 +14,6 @@ import main.walksy.lib.api.config.option.OptionGroup;
 import main.walksy.lib.api.config.option.Options;
 
 public final class RxbHudMenu implements WalksyLibApi {
-   public static final String NAME = "rxbow's utils";
    private static final Set<Option<?>> OWN_OPTIONS = Collections.newSetFromMap(new IdentityHashMap<>());
    private static volatile boolean dirty;
    private static volatile long dirtyAt;
@@ -36,7 +35,7 @@ public final class RxbHudMenu implements WalksyLibApi {
    }
 
    private static OptionGroup generalTweaks() {
-      return OptionGroup.builder("Tweaks")
+      return OptionGroup.builder("General")
          .option(Options.ofKeybind("Zoom Key", RxbHudZoom.INSTANCE.zoomKey()).build())
          .option(
             bool(

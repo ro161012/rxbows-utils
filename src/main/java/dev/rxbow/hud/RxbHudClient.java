@@ -1,6 +1,5 @@
 package dev.rxbow.hud;
 
-import java.io.IOException;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents.EndTick;
@@ -12,13 +11,7 @@ public final class RxbHudClient implements ClientModInitializer {
 
    public void onInitializeClient() {
       RxbHudZoom.init();
-      Runtime.getRuntime().addShutdownHook(new Thread(() -> {
-         try {
-            RxbHud.INSTANCE.config().save();
-         } catch (IOException var1) {
-            LOGGER.warn("Could not save rxbowhud.json during shutdown.", var1);
-         }
-      }, "rxbow's utils config save"));
+      Runtime.getRuntime().addShutdownHook(new Thread(RxbHud.INSTANCE::save, "rxbow's utils config save"));
       ClientTickEvents.END_CLIENT_TICK.register((EndTick)client -> RxbHudMenu.tick());
    }
 }
